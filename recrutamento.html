@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recrutamento - Guilda Antídoto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo-antidoto.png" alt="Logo Antídoto">
+                <span>ANTÍDOTO</span>
+            </a>
+            <div class="menu-hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="noticias.html">Notícias</a></li>
+                <li><a href="recrutamento.html" class="cta-button-nav active">Recrutamento</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="recruitment-section">
+            <div class="container animate-on-scroll">
+                <h2 class="section-title">Junte-se às nossas fileiras</h2>
+                <p class="section-subtitle">Buscamos jogadores comprometidos e que queiram crescer em equipe. Por favor, preencha o formulário com atenção. Analisaremos todas as aplicações e entraremos em contato via Discord.</p>
+                
+                <form id="recruitment-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nickname">Seu Nickname no Jogo</label>
+                            <input type="text" id="nickname" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="discord">Seu Discord (Ex: usuario#1234)</label>
+                            <input type="text" id="discord" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="classe">Sua Classe / Estilo de Jogo Principal</label>
+                        <select id="classe" required>
+                            <option value="" disabled selected>Selecione uma opção...</option>
+                            <option value="tanque">Tanque</option>
+                            <option value="dps_melee">DPS Corpo a Corpo</option>
+                            <option value="dps_ranged">DPS à Distância</option>
+                            <option value="suporte">Suporte / Healer</option>
+                            <option value="flex">Flexível</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="motivacao">Por que você quer se juntar à Antídoto?</label>
+                        <textarea id="motivacao" rows="6" placeholder="Fale sobre sua experiência, seus objetivos no jogo e o que espera da guilda."></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Enviar Aplicação</button>
+                    <div id="form-message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col"><img src="images/logo-antidoto.png" class="footer-logo"><p>Forjando nosso legado nos campos de batalha de Throne and Liberty desde 2025.</p></div>
+                <div class="footer-col"><h4>Links Rápidos</h4><ul><li><a href="index.html#sobre">Sobre Nós</a></li><li><a href="noticias.html">Notícias</a></li><li><a href="recrutamento.html">Recrutamento</a></li><li><a href="#">Código de Conduta</a></li></ul></div>
+                <div class="footer-col"><h4>Junte-se à Comunidade</h4><p>Siga-nos em nossas redes sociais e participe do nosso Discord!</p><div class="social-links"><a href="#"><i class="fab fa-discord"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-twitch"></i></a></div></div>
+            </div>
+            <div class="copyright">&copy; 2025 Guilda Antídoto. Todos os direitos reservados.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
